@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Practice – Document + Console</title>
+</head>
+<body>
+
+<script>
+document.write("<h2>JavaScript </h2>");
+console.log("JavaScript Programs");
+
+/* 1. Add two numbers */
+function add(a, b) {
+  return a + b;
+}
+document.write("<h3>1. Add:</h3>" + add(5, 3));
+console.log("1. Add:", add(5, 3));
+
+/* 2. Positive, Negative, Zero */
+let num = -4;
+document.write("<h3>2. Number Check:</h3>");
+if (num > 0) {
+  document.write("Positive");
+  console.log("2. Positive");
+} else if (num < 0) {
+  document.write("Negative");
+  console.log("2. Negative");
+} else {
+  document.write("Zero");
+  console.log("2. Zero");
+}
+
+/* 3. For loop 1–10 */
+document.write("<h3>3. For Loop:</h3>");
+for (let i = 1; i <= 10; i++) {
+  document.write(i + " ");
+  console.log("3.", i);
+}
+
+/* 4. While loop 5–1 */
+document.write("<h3>4. While Countdown:</h3>");
+let c = 5;
+while (c >= 1) {
+  document.write(c + " ");
+  console.log("4.", c);
+  c--;
+}
+
+/* 5. Object */
+let car = { model: "Honda", year: 2022, color: "White" };
+document.write("<h3>5. Car Object:</h3>" + car.model + ", " + car.year + ", " + car.color);
+console.log("5. Car:", car);
+
+/* 6. Array add/remove */
+let fruits = ["Apple", "Banana"];
+fruits.push("Orange");
+fruits.pop();
+document.write("<h3>6. Fruits:</h3>" + fruits);
+console.log("6. Fruits:", fruits);
+
+/* 7. Prime check */
+function isPrime(n) {
+  if (n <= 1) return false;
+  for (let i = 2; i < n; i++) if (n % i === 0) return false;
+  return true;
+}
+document.write("<h3>7. Prime (7):</h3>" + isPrime(7));
+console.log("7. Prime:", isPrime(7));
+
+/* 8. Factorial */
+function factorial(n) {
+  let f = 1;
+  for (let i = 1; i <= n; i++) f *= i;
+  return f;
+}
+document.write("<h3>8. Factorial:</h3>" + factorial(5));
+console.log("8. Factorial:", factorial(5));
+
+/* 9. Largest in array */
+let arr = [10, 40, 5];
+document.write("<h3>9. Largest:</h3>" + Math.max(...arr));
+console.log("9. Largest:", Math.max(...arr));
+
+/* 10. Nested object */
+let student = { name: "Ravi", marks: { math: 90 } };
+document.write("<h3>10. Nested Value:</h3>" + student.marks.math);
+console.log("10. Nested Value:", student.marks.math);
+
+/* 11. Switch – Day */
+let day = 3;
+document.write("<h3>11. Day:</h3>");
+switch (day) {
+  case 1: document.write("Monday"); console.log("11. Monday"); break;
+  case 2: document.write("Tuesday"); console.log("11. Tuesday"); break;
+  case 3: document.write("Wednesday"); console.log("11. Wednesday"); break;
+}
+
+/* 12. Dice roll */
+let dice = Math.floor(Math.random() * 6) + 1;
+document.write("<h3>12. Dice:</h3>" + dice);
+console.log("12. Dice:", dice);
+
+/* 13. Reverse string */
+function reverseStr(str) {
+  return str.split("").reverse().join("");
+}
+document.write("<h3>13. Reverse:</h3>" + reverseStr("Hello"));
+console.log("13. Reverse:", reverseStr("Hello"));
+
+/* 14. Increment & Decrement */
+let x = 5;
+x++; x--;
+document.write("<h3>14. Increment/Decrement:</h3>" + x);
+console.log("14. Value:", x);
+
+/* 15. Swap numbers */
+let a = 5, b = 10, temp;
+temp = a; a = b; b = temp;
+document.write("<h3>15. Swap:</h3>" + a + ", " + b);
+console.log("15. Swap:", a, b);
+
+/* 16. Largest of 3 */
+let n1 = 5, n2 = 8, n3 = 3;
+let largest = (n1 > n2 && n1 > n3) ? n1 : (n2 > n3 ? n2 : n3);
+document.write("<h3>16. Largest of 3:</h3>" + largest);
+console.log("16. Largest:", largest);
+
+/* 17. Calculator if-else */
+let p = 4, q = 2, op = "+";
+let result = op === "+" ? p + q : op === "-" ? p - q : op === "*" ? p * q : p / q;
+document.write("<h3>17. Calculator:</h3>" + result);
+console.log("17. Calculator:", result);
+
+/* 18. Even or Odd */
+document.write("<h3>18. Even/Odd:</h3>" + (10 % 2 === 0 ? "Even" : "Odd"));
+console.log("18. Even/Odd:", 10 % 2 === 0);
+
+/* 19. Vote Eligibility */
+let age = 20;
+document.write("<h3>19. Vote:</h3>" + (age >= 18 ? "Eligible" : "Not Eligible"));
+console.log("19. Vote:", age >= 18);
+
+/* 20. == vs === */
+document.write("<h3>20. == vs ===:</h3>" + (5 == "5") + ", " + (5 === "5"));
+console.log("20. == vs ===:", 5 == "5", 5 === "5");
+
+/* 21. Divisible by 3 & 5 */
+let d = 15;
+document.write("<h3>21. Divisible:</h3>" + (d % 3 === 0 && d % 5 === 0));
+console.log("21. Divisible:", d % 3 === 0 && d % 5 === 0);
+
+/* 22. Assignment operators */
+let total = 0;
+for (let i = 1; i <= 3; i++) total += i;
+document.write("<h3>22. Assignment:</h3>" + total);
+console.log("22. Assignment:", total);
+
+/* 23. Square & Cube */
+let s = 4;
+document.write("<h3>23. Square & Cube:</h3>" + (s ** 2) + ", " + (s ** 3));
+console.log("23. Square:", s ** 2, "Cube:", s ** 3);
+
+/* 24. Century year */
+let year = 2000;
+document.write("<h3>24. Century Year:</h3>" + (year % 400 === 0));
+console.log("24. Century Year:", year % 400 === 0);
+
+/* 25. Vowel or Consonant */
+let ch = "a";
+document.write("<h3>25. Vowel:</h3>" + ("aeiou".includes(ch)));
+console.log("25. Vowel:", "aeiou".includes(ch));
+
+/* 26. Multiple of 10 */
+document.write("<h3>26. Multiple of 10:</h3>" + (50 % 10 === 0));
+console.log("26. Multiple of 10:", 50 % 10 === 0);
+
+/* 27. Greater number */
+document.write("<h3>27. Greater:</h3>" + (10 > 5 ? 10 : 5));
+console.log("27. Greater:", 10 > 5 ? 10 : 5);
+
+/* 28. Switch calculator */
+let calc = "*";
+let res;
+switch (calc) {
+  case "*": res = 5 * 2; break;
+}
+document.write("<h3>28. Switch Calc:</h3>" + res);
+console.log("28. Switch Calc:", res);
+
+/* 29. Negative check */
+document.write("<h3>29. Negative:</h3>" + (num < 0));
+console.log("29. Negative:", num < 0);
+
+/* 30. Age category */
+let ag = 65;
+let category = ag < 13 ? "Child" : ag <= 19 ? "Teen" : ag <= 59 ? "Adult" : "Senior";
+document.write("<h3>30. Age Category:</h3>" + category);
+console.log("30. Age Category:", category);
+
+/* 31. Empty string */
+let str = "";
+document.write("<h3>31. Empty String:</h3>" + (str === ""));
+console.log("31. Empty String:", str === "");
+
+/* 32. Days in month */
+let month = "February";
+let days = month === "February" ? "28/29" : "31";
+document.write("<h3>32. Days:</h3>" + days);
+console.log("32. Days:", days);
+
+/* 33. Triangle validity */
+let a1 = 60, a2 = 60, a3 = 60;
+document.write("<h3>33. Triangle:</h3>" + (a1 + a2 + a3 === 180));
+console.log("33. Triangle:", a1 + a2 + a3 === 180);
+
+/* 34. Multiples of 3 */
+document.write("<h3>34. Multiples of 3:</h3>");
+for (let i = 1; i <= 10; i++) {
+  document.write(i * 3 + " ");
+  console.log("34.", i * 3);
+}
+
+/* 35. Countdown 10–1 */
+document.write("<h3>35. Countdown:</h3>");
+let t = 10;
+while (t >= 1) {
+  document.write(t + " ");
+  console.log("35.", t);
+  t--;
+}
+</script>
+
+</body>
+</html>
